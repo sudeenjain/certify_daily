@@ -1,67 +1,67 @@
 {
   "Microsoft Learn": {
     "hash": "51d617cd745ee428b10c8112b80e5c09ff92fcd6d211d69997eae1bcdf928f83",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Google Developers": {
     "hash": "5d1b61d81394ca604314da422c7da755f51b7b820e5dc74a7a208f82e0432494",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Meta Blueprint": {
     "hash": "704110cf543442df8ebb6a13a4a4f8db2ee83e9e3f200a583cc233e32e7087b5",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "NVIDIA Deep Learning Institute": {
     "hash": "e0bb272da939842dba0095e2d8151ef190cbbd632148f32713e7c8477460c02b",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Databricks Academy": {
     "hash": "81fe5c517ba500d17a29b64e569765c0a6922dd06e5c4d796da31fc4115ce8ea",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "MongoDB University": {
     "hash": "bd97b89686d0f9bb14715a0035ac1801a916c2eaf1c5b1bed3eaf82800f4c98f",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Red Hat": {
     "hash": "6493bf6582b46fd5332823e8525ad636ded18cf2c7e83be061a2b896fefc28f3",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Linux Foundation": {
-    "hash": "a777cf3d89c74dd634fc65c6423f46e7e1b5cd8ad333270d4fcc930c21c6dfef",
-    "last_checked": "2026-12-05 21:24"
+    "hash": "67342b23d7368c85dd4207a70ff2e4822d59a38308b343f6f71521dbd78370dc",
+    "last_checked": "2026-12-06 21:26"
   },
   "SAP Learning": {
     "hash": "18cd42f32775b5ab0c4de3568a17a86c2e7ee07ea9ebd4dab44a215b6617f262",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "UiPath Academy": {
-    "hash": "a7988e219518c1c27cd2af45038bd504a1723239c78eacd0e7a33ef005485791",
-    "last_checked": "2026-12-05 21:24"
+    "hash": "4d1e895fb4708d772fb11328c97437f739063dfcde5837d35cfbdfc3dfac54d3",
+    "last_checked": "2026-12-06 21:26"
   },
   "Intel": {
     "hash": "9ad7151b966fe1b7701b61ba1bfc96dc31a327ca54ddf7f4acc491809ccb85c6",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Fortinet Training Institute": {
     "hash": "5d32e672e3feffec5e3256bfc2f85c83d0741cb6c6bc429324fbd4fc33d9c055",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Palo Alto Networks": {
     "hash": "55799a57f526b75ec2466afd22b185204ebbd220e9317ae594b871c188f23aee",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Check Point": {
     "hash": "43a5bee6576dd1138ee57150ce473dd47e56bc2f01d4368ca8e3e905394f87b0",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Splunk Education": {
     "hash": "9f0965bc9ced22e50c80c1d987794d174e5bb737a7e49956ca0cf3bf3c37e4cd",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Elastic Training": {
     "hash": "4e01d83c0a1e6b33fb8f3ef28ae2311bd231da3ae481c4f15d843cf2169a63ca",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Cloudflare Learning": {
     "hash": "ec030309acc7bc4f56997f346a9ec799e645d4e9d5d029a2de1c90382c94f7d9",
@@ -69,23 +69,23 @@
   },
   "Atlassian University": {
     "hash": "a1a7a7a787a45138f1c5cd050df4d563ed8a75c6478fa731a18ade9a12ccf361",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "HubSpot Academy": {
     "hash": "cdc992d6a27d9dc7aa37fa1744e4f2a4685278595915e9ec067662b54ca8dd61",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Semrush Academy": {
     "hash": "93a33e770b601d692bd4e69113f02d2127160fb8772c06a4288cf3bf20d4f249",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Google Skillshop": {
     "hash": "fb6fa3408cadd6ce1130f079eefcbd87120c6cf32614deb7061f8b69c0182923",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "MathWorks": {
     "hash": "4e915c0baaa369c83bd577cc1ed343a55275634ae5f822cf86f2c69153143648",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Ansys Innovation Courses": {
     "hash": "c2ac37c12f2146c611213ebbd3e28ef585ec4ab070e068a3eb6ed8ebd64a15a6",
@@ -93,98 +93,98 @@
   },
   "Bentley Education": {
     "hash": "231a0087a7390d080b1e46e66edad1825a9e7265fe8b3742b404596c1a8ec004",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Cisco Skills for All": {
     "hash": "7bffa016d3131847f92ecfbed90eadafa009582d6e52fe5d7e1a5ab5896fdeeb",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Juniper Open Learning": {
     "hash": "4bcf6fe9a7961cdca1875dc656968a2d6b5b24b998e844685ab1714eda7bf16e",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Kubernetes / CNCF": {
     "hash": "e5b50794e6ed86ddb4368bfa95dd6ab7133ed0d688d209cadf3d643db2859074",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "GitLab Learn": {
     "hash": "616efc833e475db1bccbd4b222869ebb6453f19ee621b7d2dbad857584fba0e4",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Postman Academy": {
     "hash": "a77f2d506570c2b821ebe298fd50541c3cd15dea02605ee16831d7f7676bec00",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "HackerRank": {
     "hash": "8a19964672ace1ce6216c546f86e19711269eff208d39fedf48d8dd4e801fc0f",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Kaggle Learn": {
     "hash": "40def2c5b9fa8754b8cf4d0f041cfcb9cd9bbdcad0ae8a33306597854e1278f6",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "DataCamp": {
     "hash": "028cb856de7e370350af11e1214e9450316627c6a08503f8e69ad8173b3b25e6",
     "last_checked": "2026-11-07 18:11"
   },
   "Simplilearn SkillUp": {
-    "hash": "8dd4c11d798ae353a418f3f5e9d5ec9c6a7d696e5e13949f0fdae088fb5bcdc1",
-    "last_checked": "2026-12-05 21:24"
+    "hash": "5bfa36b42fc70dec78411da06226d9742a1a4beb4326a36ce00063fecd39424a",
+    "last_checked": "2026-12-06 21:26"
   },
   "Great Learning Academy": {
-    "hash": "a763e1b72d61f0586d97097bae74fda0b7748907337b7245e55d70f45e35ffc4",
-    "last_checked": "2026-12-05 21:24"
+    "hash": "9dd78cf56855f3d8413a6e04613f06c9178a91fdb90fe77567874140a826dc20",
+    "last_checked": "2026-12-06 21:26"
   },
   "Infosys Springboard": {
     "hash": "9bcdd128522b248e6172135f06a854e5857d82ea725d9b2bc87a31ff4648a51e",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Wipro TalentNext": {
     "hash": "57959437186a383fab9dda7e3cea2e5cbcec19d62d4d915aff9aae2248494153",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Forage": {
     "hash": "41e1b3afe4461f80c5a9442fe633251c81ac6d21533dd80ec3b890dd4983eaa1",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "JPMorgan Chase (Forage)": {
     "hash": "41134e804651829e823b064626cecec9b9a7cb9c3b1be92c967c6c0485409f84",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Goldman Sachs (Forage)": {
     "hash": "41134e804651829e823b064626cecec9b9a7cb9c3b1be92c967c6c0485409f84",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Deloitte (Forage)": {
     "hash": "41134e804651829e823b064626cecec9b9a7cb9c3b1be92c967c6c0485409f84",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Tata Group (Forage)": {
     "hash": "41134e804651829e823b064626cecec9b9a7cb9c3b1be92c967c6c0485409f84",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "PwC (Forage)": {
     "hash": "41134e804651829e823b064626cecec9b9a7cb9c3b1be92c967c6c0485409f84",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Snowflake": {
     "hash": "af4e33d305c7055b1cf7c0fdd8e14e1700d4f1c8f00d7c37a78a54e809bd8360",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "Automation Anywhere University": {
     "hash": "f56915852dcf5470c44c1453b7b0f7c52317f6a2dbf0ecec0a69ee1e10704104",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "HP LIFE": {
-    "hash": "2b69e55fa6a309605d7374d3ba07079ea058952ea9ac35f028092b90ef1ecd12",
-    "last_checked": "2026-12-05 21:24"
+    "hash": "0a28972ef684983a19fafab77cc6d13ffcf457bb0c3f6459456240233ade1b7c",
+    "last_checked": "2026-12-06 21:26"
   },
   "VMware Learning (Broadcom)": {
     "hash": "8868538f988c5cc6892c5da0e3a45ee96c9fd987c144d4715dd072904b1bb1cc",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   },
   "TCS iON": {
     "hash": "b5a338907e29b1afdbeb7f9c315079b6dd6abc41b775917d5dc5dc4c1db99b05",
-    "last_checked": "2026-12-05 21:24"
+    "last_checked": "2026-12-06 21:26"
   }
 }
